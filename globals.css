@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 6% 9%;
+    --foreground: 51 100% 50%;
+    --card: 60 6% 12%;
+    --card-foreground: 0 0% 100%;
+    --popover: 60 6% 10%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 51 100% 50%;
+    --primary-foreground: 60 6% 5%;
+    --secondary: 60 6% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 60 6% 25%;
+    --muted-foreground: 0 0% 80%;
+    --accent: 15 100% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 60 6% 18%;
+    --input: 60 6% 18%;
+    --ring: 51 100% 50%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 60 6% 9%;
+    --foreground: 51 100% 50%;
+    --card: 60 6% 12%;
+    --card-foreground: 0 0% 100%;
+    --popover: 60 6% 10%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 51 100% 50%;
+    --primary-foreground: 60 6% 5%;
+    --secondary: 60 6% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 60 6% 25%;
+    --muted-foreground: 0 0% 80%;
+    --accent: 15 100% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 60 6% 18%;
+    --input: 60 6% 18%;
+    --ring: 51 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-primary selection:text-primary-foreground;
+  }
+}
+
+.roulette-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.number-chip {
+  @apply flex items-center justify-center rounded-lg h-12 w-full font-bold text-lg transition-all active:scale-95 cursor-pointer border-2;
+}
+
+.number-red {
+  @apply bg-accent border-accent text-white;
+}
+
+.number-black {
+  @apply bg-[#1a1a17] border-[#333] text-white;
+}
+
+.number-green {
+  @apply bg-emerald-600 border-emerald-600 text-white;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #FFD700 0%, #B8860B 100%);
+}
+
+.charcoal-gradient {
+  background: linear-gradient(180deg, #2A2A27 0%, #1A1A17 100%);
+}
